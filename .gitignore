@@ -1,0 +1,7 @@
+build/
+data/
+docs/
+logs/
+*.pyc
+*.tar.gz
+*.pem

@@ -1,0 +1,7 @@
+*.pyc
+*.pth.tar
+cat_dog*
+plants*
+data/fish_cls/**/*.jpg
+data/fish_cls/**/*.png
+logs/
